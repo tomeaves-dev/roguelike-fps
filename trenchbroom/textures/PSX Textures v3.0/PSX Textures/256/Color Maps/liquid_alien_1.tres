@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://d1ndnqxakdri6"]
+
+[ext_resource type="Texture2D" uid="uid://cbffbl3bofnmr" path="res://trenchbroom/textures/PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1.png" id="1_8uv20"]
+
+[resource]
+albedo_texture = ExtResource("1_8uv20")
+metallic_specular = 0.0
+texture_filter = 2

@@ -1,0 +1,18 @@
+// Game: roguelike-fps
+// Format: Valve
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "trenchbroom"
+// brush 0
+{
+( -64 -64 -16 ) ( -64 -63 -16 ) ( -64 -64 -15 ) "PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 -64 -16 ) ( -64 -64 -15 ) ( -63 -64 -16 ) "PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 -64 -16 ) ( -63 -64 -16 ) ( -64 -63 -16 ) "PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 64 64 16 ) ( 64 65 16 ) ( 65 64 16 ) "PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 64 64 16 ) ( 65 64 16 ) ( 64 64 17 ) "PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 64 16 ) ( 64 64 17 ) ( 64 65 16 ) "PSX Textures v3.0/PSX Textures/256/Color Maps/liquid_alien_1" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
