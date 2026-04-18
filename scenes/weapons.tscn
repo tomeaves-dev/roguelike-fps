@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dq3rxqx170v3v"]
+
+[ext_resource type="PackedScene" uid="uid://bbgqbdumd6ti4" path="res://scenes/gun.tscn" id="1_jq0ys"]
+
+[node name="Weapons" type="Node3D" unique_id=1321702895]
+
+[node name="Gun" parent="." unique_id=1506810399 instance=ExtResource("1_jq0ys")]

@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://bbgqbdumd6ti4"]
+
+[ext_resource type="Script" uid="uid://cj2lashb4vp0q" path="res://scripts/gun.gd" id="1_og67c"]
+[ext_resource type="PackedScene" uid="uid://daen5q6ad713a" path="res://assets/kenney_blaster-kit_2.1/Models/FBX format/blaster-d.fbx" id="1_x77fm"]
+[ext_resource type="PackedScene" uid="uid://cqeg404p8u1rk" path="res://assets/BinbunVFX/muzzle_flash/effects/big_flash/big_flash_03.tscn" id="3_gp1hk"]
+[ext_resource type="AudioStream" uid="uid://bv65qngjgkldn" path="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-3.wav" id="4_qd4js"]
+[ext_resource type="Script" uid="uid://bm6o77m1dlsqw" path="res://scripts/random_sound.gd" id="5_6b133"]
+[ext_resource type="AudioStream" uid="uid://bj2q03d6fsqkn" path="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-1.wav" id="5_lu2bp"]
+[ext_resource type="AudioStream" uid="uid://d1u3qskghgsa2" path="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-2.wav" id="6_6hbmn"]
+[ext_resource type="AudioStream" uid="uid://c4q182i7fg0mx" path="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-4.wav" id="8_4fxfn"]
+[ext_resource type="AudioStream" uid="uid://dv2wkbsauau5p" path="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-5.wav" id="9_rrmri"]
+[ext_resource type="AudioStream" uid="uid://d2akd6s88psy8" path="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-6.wav" id="10_gvx52"]
+
+[sub_resource type="Animation" id="Animation_6b133"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_haq8l"]
+resource_name = "idle"
+
+[sub_resource type="Animation" id="Animation_qd4js"]
+resource_name = "shoot"
+length = 0.2
+tracks/0/type = "position_3d"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Model")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = PackedFloat32Array(0, 1, 0, -0.1, 0.2, 0.2, 1, 0, 0, 0)
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Model:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.19999999),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.17453292, 0, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6b133"]
+_data = {
+&"RESET": SubResource("Animation_6b133"),
+&"idle": SubResource("Animation_haq8l"),
+&"shoot": SubResource("Animation_qd4js")
+}
+
+[node name="Gun" type="Node3D" unique_id=1506810399 node_paths=PackedStringArray("muzzle_flash", "shoot_sound")]
+script = ExtResource("1_og67c")
+muzzle_flash = NodePath("Model/BigFlash_03")
+shoot_sound = NodePath("ShootSound")
+
+[node name="Model" type="Node3D" parent="." unique_id=931393564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0.2)
+
+[node name="blaster-d" parent="Model" unique_id=467609380 instance=ExtResource("1_x77fm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.30000007, -0.50000006)
+
+[node name="BigFlash_03" parent="Model" unique_id=1166401343 instance=ExtResource("3_gp1hk")]
+transform = Transform3D(-3.059797e-08, 0, 0.7, 0, 0.7, 0, -0.7, 0, -3.059797e-08, 0.197936, -0.24469224, -0.96616197)
+preview = false
+one_shot = true
+speed_scale = 5.0
+
+[node name="ShootSound" type="AudioStreamPlayer3D" parent="." unique_id=564420727]
+script = ExtResource("5_6b133")
+sounds = Array[AudioStream]([ExtResource("5_lu2bp"), ExtResource("6_6hbmn"), ExtResource("4_qd4js"), ExtResource("8_4fxfn"), ExtResource("9_rrmri"), ExtResource("10_gvx52")])
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1922209286]
+libraries/ = SubResource("AnimationLibrary_6b133")

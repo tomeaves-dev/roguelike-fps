@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://blht7jkfexq75"]
+
+[ext_resource type="Texture2D" uid="uid://be1x7iof3aout" path="res://assets/kenney_crosshair-pack/PNG/Outline/crosshair011.png" id="1_ahhtf"]
+
+[node name="HUD" type="CanvasLayer" unique_id=2011608192]
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1099820490]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer" unique_id=1708230554]
+layout_mode = 2
+texture = ExtResource("1_ahhtf")

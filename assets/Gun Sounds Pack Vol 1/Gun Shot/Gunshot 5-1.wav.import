@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bj2q03d6fsqkn"
+path="res://.godot/imported/Gunshot 5-1.wav-1c801248b362536f84b55bebc69c59f2.sample"
+
+[deps]
+
+source_file="res://assets/Gun Sounds Pack Vol 1/Gun Shot/Gunshot 5-1.wav"
+dest_files=["res://.godot/imported/Gunshot 5-1.wav-1c801248b362536f84b55bebc69c59f2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
